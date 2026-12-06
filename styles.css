@@ -7,9 +7,8 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
-    color: #333;
-    background: #0a0a1a;
     color: #e0e0ff;
+    background: #0a0a1a;
 }
 
 header {
@@ -46,6 +45,15 @@ nav {
 
 .nav-links a:hover {
     color: #a78bfa;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #e0e0ff;
+    font-size: 1.5rem;
+    cursor: pointer;
 }
 
 .hero {
@@ -143,7 +151,7 @@ nav {
     font-weight: bold;
 }
 
-.test-results {
+.test-results, .bug-report {
     background: rgba(255, 255, 255, 0.05);
     padding: 2rem;
     border-radius: 10px;
@@ -157,6 +165,12 @@ nav {
     margin: 2rem auto;
     border-radius: 15px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.ad-note {
+    text-align: center;
+    font-style: italic;
+    opacity: 0.8;
 }
 
 footer {
@@ -181,6 +195,19 @@ footer {
     }
     .nav-links {
         display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        background: rgba(10, 10, 30, 0.95);
+        padding: 1rem;
+        border-radius: 10px;
+    }
+    .nav-links.active {
+        display: flex;
+    }
+    .menu-toggle {
+        display: block;
     }
     .feature-grid {
         grid-template-columns: 1fr;
