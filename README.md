@@ -1,7 +1,14 @@
 # multi-platform-streamliner
 Demo app for streamlining content across platforms using Grok Imagine generated assets. Testing multi-platform capabilities, bug reporting, and advertising.
 
-## Updates (2026-12-08)
+## Updates (2026-12-10)
+- Confirmed Grok Imagine image generation limit still active.
+- Created and added platform-specific image variants (IG square, TikTok vertical, X landscape, YouTube, smartwatch, mobile) from existing hero.jpg.
+- Updated BUG_REPORT.md with latest testing: SSO-protected Netlify demo, generation quota bug.
+- Hero image (Grok Imagine multi-device dashboard) used for cross-platform advertising demo.
+- Variants ready for streamlined advertising across platforms.
+
+## Previous (2026-12-09)
 - Tested with existing Grok Imagine hero.jpg (multi-device dashboard).
 - Confirmed image generation limit reached when attempting new assets.
 - Live Netlify demo requires SSO (site not found publicly).
